@@ -1,29 +1,29 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "periodos": [
   {
    "n": "En el año (YTD)",
-   "nom": 5.51,
-   "real": 2.38
+   "nom": 6.01,
+   "real": 2.87
   },
   {
    "n": "1 año",
-   "nom": 5.13,
-   "real": 2.01
+   "nom": 6.0,
+   "real": 2.86
   },
   {
    "n": "5 años",
-   "nom": 54.11,
-   "real": 28.66,
-   "ann_nom": 9.03,
-   "ann_real": 5.17
+   "nom": 54.37,
+   "real": 28.87,
+   "ann_nom": 9.07,
+   "ann_real": 5.2
   },
   {
    "n": "10 años",
-   "nom": 222.24,
-   "real": 132.97,
-   "ann_nom": 12.41,
-   "ann_real": 8.83
+   "nom": 223.08,
+   "real": 133.57,
+   "ann_nom": 12.44,
+   "ann_real": 8.85
   }
  ]
 }
